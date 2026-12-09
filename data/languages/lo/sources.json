@@ -1,0 +1,27 @@
+{
+  "tag": "lo",
+  "version": "0.1.0",
+  "sources": [
+    {
+      "id": "lo-wikipedia",
+      "url": "https://lo.wikipedia.org/",
+      "license": "cc-by-sa-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "verdict": "ship",
+      "role": "encyclopedic prose; lexicon source",
+      "notes": "random article extracts; sha256 pins the retained evaluation text, fetch_corpus.py records the full download",
+      "status": "downloaded",
+      "sha256": "e0ab887b58937b320ddea8829ec565fa2d28600ebe010b7f3fe45fef34a48500"
+    },
+    {
+      "id": "laonlp-silver",
+      "url": "https://pypi.org/project/laonlp/",
+      "license": "apache-2.0",
+      "verdict": "eval",
+      "role": "silver segmentation labels; evaluation only, never shipped",
+      "status": "downloaded"
+    }
+  ],
+  "gold_dev_sha256": "6c62f1ad1da60a9d304417b9cce4c3a18ba574a5203584f8402044b450f84e4a",
+  "gold_sha256": "867da6584e3ca99642dad07f950a5090dd12d2a3e9277f2c556af4e4c5d9ec51"
+}

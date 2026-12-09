@@ -1,0 +1,8 @@
+# Raw downloads and generated artifacts.
+data/languages/lo/raw/
+releases/pack-lo/
+releases/*.zip
+
+__pycache__/
+*.pyc
+.pytest_cache/
