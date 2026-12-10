@@ -18,7 +18,7 @@ General capability stays in `Nexaloid` (core, pack builder, quality gate) and
   (error reduction 0.654), merge ratio 0.019.
 - **Not released.** A silver reference is not a human gold standard; the corpus is
   small (79 articles) and the pack is a pilot until someone reviews the segmentation
-  or a human treebank exists.
+  or a human treebank exists. The pilot snapshot is tagged `pilot-v0.1.0`.
 
 ## Build and verify
 
