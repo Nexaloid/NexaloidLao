@@ -1,0 +1,30 @@
+{
+  "schema": "nexaloid.language_pack.manifest.v1",
+  "tag": "lo",
+  "version": "0.1.0",
+  "pack": {
+    "tag": "lo",
+    "version": "0.1.0",
+    "dict": "lexicon.nxdict",
+    "dict_sha256": "3f95d35146e6a572f896d4b40f63c711cbbf3eff0033377cd562541095c557ae"
+  },
+  "lexicon": {
+    "path": "data/languages/lo/derived/lo_lexicon.tsv",
+    "entries": 1255,
+    "sha256": "1c262f812b141415850aded3bdc3326e45fd5b4b92ecb400c20529d692497b0c"
+  },
+  "gold": {
+    "dev": {
+      "path": "data/languages/lo/gold/dev.jsonl",
+      "sha256": "6c62f1ad1da60a9d304417b9cce4c3a18ba574a5203584f8402044b450f84e4a"
+    },
+    "test": {
+      "path": "data/languages/lo/gold/test.jsonl",
+      "sha256": "867da6584e3ca99642dad07f950a5090dd12d2a3e9277f2c556af4e4c5d9ec51"
+    }
+  },
+  "licenses": [
+    "lo-wikipedia: CC BY-SA 4.0, attribution + share-alike, lexicon and pack source",
+    "laonlp-silver: Apache-2.0, evaluation labels only, not shipped"
+  ]
+}

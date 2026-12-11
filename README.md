@@ -16,9 +16,28 @@ General capability stays in `Nexaloid` (core, pack builder, quality gate) and
 - **Pack**: builds for `lo` (NFC, no case folding) and passes the L1 gate against the
   silver reference: **boundary F1 0.713** vs the cluster baseline **0.171**
   (error reduction 0.654), merge ratio 0.019.
-- **Not released.** A silver reference is not a human gold standard; the corpus is
-  small (79 articles) and the pack is a pilot until someone reviews the segmentation
-  or a human treebank exists. The pilot snapshot is tagged `pilot-v0.1.0`.
+- **Released**: `v0.1.0` (`releases/pack-lo`, 1,255 entries). A silver reference is
+  not a human gold standard and the corpus is small (79 articles), so this is a pilot
+  release: the pack ships with its provenance and gate result, not a gold-quality claim.
+
+## Get the pack
+
+The released pack is a GitHub release, not a package:
+
+```powershell
+gh release download v0.1.0 --repo Nexaloid/NexaloidLao --pattern "*.zip" --dir pack-lo
+Expand-Archive pack-lo/nexaloid-pack-lo-0.1.0.zip -DestinationPath pack-lo/0.1.0
+```
+
+```python
+from nexaloid import Tokenizer
+
+tokenizer = Tokenizer(language="lo")
+tokenizer.load_language_pack("pack-lo/0.1.0")
+```
+
+`https://github.com/Nexaloid/NexaloidLao/releases/latest/download/nexaloid-pack-lo-0.1.0.zip`
+always resolves to the newest pack.
 
 ## Build and verify
 
